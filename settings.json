@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "Gloomy",
+    "username": "Mukul",
     "password": "rajraj20",
     "type": "offline"
   },
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "Hello! I'm a regular player",
-        "Subscribe to GloomyXD!",
-        "Want To Join GloomyXD Discord Server? https://discord.gg/ht6tMpXcmw"
+        "Hello! I'm a gonner",
+        "Subscribe to Mia!",
+        "Want To Join GloomyXD Discord Server? <a href="https://discord.gg/ht6tMpXcmw">GloomyXD</a>"
       ]
     },
     "chat-log": true,
